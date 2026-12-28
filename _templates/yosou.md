@@ -27,3 +27,12 @@ categories: [予想]
 
 情報源：
 - <リンク>
+
+<details class="dx-data" markdown="1">
+<summary>DX馬券王 入力データ（タップで開く）</summary>
+<div class="dx-body" markdown="1">
+
+<チャットに送るDX馬券王入力データをそのまま入れる。レース内容／馬・騎手の上位4頭／全頭分（馬体重・調教・脚質・休養・鉄砲・人気印）。差分フォローアップでは最終版に更新する>
+
+</div>
+</details>
