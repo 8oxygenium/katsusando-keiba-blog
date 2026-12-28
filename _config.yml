@@ -2,6 +2,8 @@ title: カツサンドの競馬ブログ
 description: 毎日のおすすめ1レースと、カツサンドの3連単予想・結果を自動投稿する競馬ブログ
 lang: ja
 timezone: Asia/Tokyo
+url: "https://kanen0naruki.com"
+baseurl: ""
 permalink: /posts/:year/:month/:day/:title/
 defaults:
   - scope:
