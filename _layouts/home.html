@@ -2,6 +2,7 @@
 layout: default
 ---
 <section class="lead-note">{{ content }}</section>
+{% include hero.html %}
 
 {% assign latest = site.posts.first %}
 {% if latest %}
