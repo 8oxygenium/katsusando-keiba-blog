@@ -2,6 +2,7 @@
 title: <レース名> 予想 — カツサンドの3連単は<馬番>→<馬番>→<馬番>
 date: YYYY-MM-DD
 race: <レース名>
+image: turf # 芝=turf / ダート=dirt / ナイター=night
 categories: [予想]
 ---
 

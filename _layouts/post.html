@@ -7,6 +7,7 @@ layout: default
     {{ page.date | date: "%Y年%-m月%-d日" }}
     {% if page.race %}／ {{ page.race }}{% endif %}
   </p>
+  {% if page.image == 'turf' %}{% include img-turf.html %}{% elsif page.image == 'dirt' %}{% include img-dirt.html %}{% elsif page.image == 'night' %}{% include img-night.html %}{% endif %}
   <div class="post-content">
     {{ content }}
   </div>

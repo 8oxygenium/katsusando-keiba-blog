@@ -3,6 +3,7 @@ title: 有馬記念 結果 — 予想1→11→2は外れ
 date: 2026-12-27
 race: 第71回 有馬記念（G1）
 categories: [結果]
+image: turf
 ---
 
 # 有馬記念 結果

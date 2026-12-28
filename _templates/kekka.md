@@ -2,6 +2,7 @@
 title: <レース名> 結果 — 予想<馬番>→<馬番>→<馬番>は<的中/外れ>
 date: YYYY-MM-DD
 race: <レース名>
+image: turf # 芝=turf / ダート=dirt / ナイター=night
 categories: [結果]
 ---
 
