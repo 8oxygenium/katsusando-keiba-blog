@@ -34,6 +34,12 @@ image: dirt
 - 東京シティ競馬（公式・枠順）: https://www.tokyocitykeiba.com/news/75138/
 - 調教診断: https://www.sanspo.com/race/article/general/20261227-HM6SDD34SBGRFI436CKXRUR6DA/
 
+## DX馬券王の予想着順（前日版入力）
+
+**8 → 11 → 5 → 7 → 6**
+
+アウトレンジ→ディクテオン→フォーエバーヤング。カツサンドの3連単8→5→11と、顔ぶれは同じで2・3着が入れ替わった形です。画面には「3つどもえ！」と出ていました。
+
 <details class="dx-data" markdown="1">
 <summary>DX馬券王 入力データ・前日版（タップで開く）</summary>
 <div class="dx-body" markdown="1">
