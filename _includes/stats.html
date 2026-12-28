@@ -1,0 +1,10 @@
+<section class="stats-box">
+  <h2>{{ site.data.stats.year }}年 カツサンドの3連単成績</h2>
+  <p class="stats-note">{{ site.data.stats.year }}年1月1日〜12月31日の計測（1レース100円換算）</p>
+  <div class="stats-grid">
+    <div class="stat"><span class="stat-num">{{ site.data.stats.races }}</span><span class="stat-label">戦</span></div>
+    <div class="stat"><span class="stat-num">{{ site.data.stats.hits }}</span><span class="stat-label">的中</span></div>
+    <div class="stat"><span class="stat-num">{% if site.data.stats.races > 0 %}{{ site.data.stats.hits | times: 100.0 | divided_by: site.data.stats.races | round: 1 }}%{% else %}—{% endif %}</span><span class="stat-label">的中率</span></div>
+    <div class="stat"><span class="stat-num">{% if site.data.stats.races > 0 %}{{ site.data.stats.payout | times: 1.0 | divided_by: site.data.stats.races | round: 1 }}%{% else %}—{% endif %}</span><span class="stat-label">回収率</span></div>
+  </div>
+</section>
