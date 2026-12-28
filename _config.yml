@@ -11,3 +11,5 @@ defaults:
       type: "posts"
     values:
       layout: "post"
+support_ofuse: ""
+support_wishlist: ""

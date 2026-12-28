@@ -257,3 +257,30 @@ a:hover { color: var(--red); }
   margin-top: 8px;
   letter-spacing: .15em;
 }
+
+.support-box {
+  margin: 36px 0 8px;
+  padding: 20px 22px;
+  border: 3px double var(--rule);
+  background: var(--paper-dark);
+  text-align: center;
+}
+.support-title {
+  margin: 0 0 8px;
+  font-size: 20px;
+  font-weight: 900;
+  letter-spacing: .06em;
+}
+.support-box p { margin: 0 0 10px; font-size: 14px; }
+.support-buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 14px !important; }
+.support-btn {
+  display: inline-block;
+  padding: 10px 22px;
+  font-weight: 900;
+  letter-spacing: .08em;
+  color: #fff8ec;
+  border-radius: 4px;
+}
+.support-btn:hover { color: #fff8ec; opacity: .88; }
+.support-ofuse { background: var(--red); }
+.support-amazon { background: var(--ink); }

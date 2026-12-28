@@ -1,0 +1,10 @@
+{% if site.support_ofuse or site.support_wishlist %}
+<aside class="support-box">
+  <p class="support-title">当たった！参考になった！という方へ</p>
+  <p>カツサンド代の投げ銭、おなしゃす。予想は無料・参考用で、的中を保証するものではありません。応援は任意です。</p>
+  <p class="support-buttons">
+    {% if site.support_ofuse %}<a class="support-btn support-ofuse" href="{{ site.support_ofuse }}" target="_blank" rel="noopener">OFUSEで投げ銭</a>{% endif %}
+    {% if site.support_wishlist %}<a class="support-btn support-amazon" href="{{ site.support_wishlist }}" target="_blank" rel="noopener">Amazonほしい物リスト</a>{% endif %}
+  </p>
+</aside>
+{% endif %}
