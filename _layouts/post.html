@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<article class="article">
+  <p class="kicker">
+    <span class="tag tag-{{ page.categories.first }}">{{ page.categories.first }}</span>
+    {{ page.date | date: "%Y年%-m月%-d日" }}
+    {% if page.race %}／ {{ page.race }}{% endif %}
+  </p>
+  <div class="post-content">
+    {{ content }}
+  </div>
+  <p class="article-foot"><a href="{{ '/' | relative_url }}">← 一面へ戻る</a></p>
+</article>

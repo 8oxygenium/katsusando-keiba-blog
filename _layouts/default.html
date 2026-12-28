@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-top">
+      <span>{{ site.time | date: "%Y年%-m月%-d日" }}</span>
+      <span>毎朝発行・おすすめ1レース</span>
+      <span>予想は参考用です</span>
+    </div>
+    <div class="masthead-main">
+      <span class="seal">カツ</span>
+      <div>
+        <p class="site-title"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
+        <p class="site-subtitle">今日のおすすめ1レースと、カツサンドの3連単</p>
+      </div>
+      <span class="seal seal-sub">3連単<br>1点</span>
+    </div>
+    <nav class="masthead-nav">
+      <a href="{{ '/' | relative_url }}">一面</a>
+      <a href="{{ '/about/' | relative_url }}">このブログについて</a>
+    </nav>
+  </header>
+
+  <main class="paper">
+    {{ content }}
+  </main>
+
+  <footer class="colophon">
+    <p>{{ site.title }} ― 予想は参考用で、的中を保証するものではありません。馬券の購入は自己責任でお願いします。</p>
+  </footer>
+</body>
+</html>
