@@ -11,5 +11,5 @@ defaults:
       type: "posts"
     values:
       layout: "post"
-support_ofuse: ""
-support_wishlist: ""
+support_ofuse: "https://ofuse.me/16090300"
+support_wishlist: "https://www.amazon.jp/hz/wishlist/ls/8KA0SKYZRU3N?ref_=wl_share"
