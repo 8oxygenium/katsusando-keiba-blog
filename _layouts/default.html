@@ -21,21 +21,43 @@
   <header class="masthead">
     <div class="masthead-top">
       <span>{{ site.time | date: "%Y年%-m月%-d日" }}</span>
-      <span>毎朝発行・おすすめ1レース</span>
+      <span>毎朝発行・重賞全部＋少頭数1レース</span>
       <span>予想は参考用です</span>
     </div>
     <div class="masthead-main">
       <span class="seal">カツ</span>
       <div>
         <p class="site-title"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
-        <p class="site-subtitle">今日のおすすめ1レースと、カツサンドの3連単</p>
+        <p class="site-subtitle">重賞全部と少頭数1レース、カツサンドの3連単</p>
       </div>
       <span class="seal seal-sub">3連単<br>1点</span>
     </div>
     <nav class="masthead-nav">
+      <button class="menu-button" id="menuButton" aria-label="メニューを開く" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
       <a href="{{ '/' | relative_url }}">一面</a>
-      <a href="{{ '/about/' | relative_url }}">このブログについて</a>
+      <a href="{{ '/backnumbers/' | relative_url }}">バックナンバー</a>
     </nav>
+    <div class="menu-drawer" id="menuDrawer" hidden>
+      <a href="{{ '/' | relative_url }}">TOP</a>
+      <a href="{{ '/backnumbers/' | relative_url }}">バックナンバー集</a>
+      <a href="{{ '/disclaimer/' | relative_url }}">免責事項</a>
+      <a href="{{ '/contact/' | relative_url }}">お問い合わせ</a>
+      <a href="{{ '/about/' | relative_url }}">アバウトミー</a>
+    </div>
+    <script>
+      (function () {
+        var btn = document.getElementById('menuButton');
+        var drawer = document.getElementById('menuDrawer');
+        btn.addEventListener('click', function () {
+          var open = drawer.hidden;
+          drawer.hidden = !open;
+          btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          btn.classList.toggle('open', open);
+        });
+      })();
+    </script>
   </header>
 
   <main class="paper">
