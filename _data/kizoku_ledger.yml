@@ -1,0 +1,9 @@
+# 競馬貴族の予想着順（上位3頭を3連単として記録。予想が出たレースだけ）
+- date: 2026-12-30
+  race: 東京シンデレラマイル（大井10R）
+  prediction: "2→8→10"
+  result: ""
+  hit: false
+  payout: 0
+  returned: 0
+  pending: true

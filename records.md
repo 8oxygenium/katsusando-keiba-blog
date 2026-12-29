@@ -31,3 +31,34 @@ permalink: /records/
 {% for r in sorted %}
 - **{{ r.date | date: "%Y年%-m月%-d日" }} {{ r.race }}**：予想 {{ r.prediction }} ／ 結果 {{ r.result }}（払戻 {{ r.payout }}円）― {% if r.hit %}**的中**（+{{ r.returned }}円）{% else %}外れ{% endif %} [結果記事]({{ r.url | relative_url }})
 {% endfor %}
+
+## DX馬券王の予想着順
+
+DX馬券王に入力して予想着順が出たレースだけ、上位3頭を3連単として記録しています（毎レースではありません）。
+
+{% assign dx_races = site.data.dx_ledger | size %}
+{% assign dx_hits = site.data.dx_ledger | where: "hit", true | size %}
+{% assign dx_returned = 0 %}
+{% for r in site.data.dx_ledger %}{% assign dx_returned = dx_returned | plus: r.returned %}{% endfor %}
+通算 **{{ dx_races }}戦{{ dx_hits }}的中**、払戻累積 **{{ dx_returned }}円**（1レース100円換算）。
+
+{% assign dx_sorted = site.data.dx_ledger | sort: "date" | reverse %}
+{% for r in dx_sorted %}
+- **{{ r.date | date: "%Y年%-m月%-d日" }} {{ r.race }}**：予想 {{ r.prediction }} ／ 結果 {{ r.result }}（払戻 {{ r.payout }}円）― {% if r.hit %}**的中**（+{{ r.returned }}円）{% else %}外れ{% endif %}
+{% endfor %}
+
+## 競馬貴族の予想着順
+
+競馬貴族に入力して予想着順が出たレースだけ、上位3頭を3連単として記録しています（毎レースではありません）。
+
+{% assign kz_done = site.data.kizoku_ledger | where_exp: "r", "r.pending != true" %}
+{% assign kz_races = kz_done | size %}
+{% assign kz_hits = kz_done | where: "hit", true | size %}
+{% assign kz_returned = 0 %}
+{% for r in kz_done %}{% assign kz_returned = kz_returned | plus: r.returned %}{% endfor %}
+通算 **{{ kz_races }}戦{{ kz_hits }}的中**、払戻累積 **{{ kz_returned }}円**（1レース100円換算）。
+
+{% assign kz_sorted = site.data.kizoku_ledger | sort: "date" | reverse %}
+{% for r in kz_sorted %}
+- **{{ r.date | date: "%Y年%-m月%-d日" }} {{ r.race }}**：予想 {{ r.prediction }}{% if r.pending %} ― 結果待ち{% else %} ／ 結果 {{ r.result }}（払戻 {{ r.payout }}円）― {% if r.hit %}**的中**（+{{ r.returned }}円）{% else %}外れ{% endif %}{% endif %}
+{% endfor %}
