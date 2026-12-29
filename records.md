@@ -28,7 +28,7 @@ permalink: /records/
 ## レースごとの記録
 
 {% assign sorted = site.data.ledger | sort: "date" | reverse %}
-{% for r in sorted %}
+{% for r in sorted limit: 3 %}
 - **{{ r.date | date: "%Y年%-m月%-d日" }} {{ r.race }}**：予想 {{ r.prediction }} ／ 結果 {{ r.result }}（払戻 {{ r.payout }}円）― {% if r.hit %}**的中**（+{{ r.returned }}円）{% else %}外れ{% endif %} [結果記事]({{ r.url | relative_url }})
 {% endfor %}
 
@@ -43,7 +43,7 @@ DX馬券王に入力して予想着順が出たレースだけ、上位3頭を3�
 通算 **{{ dx_races }}戦{{ dx_hits }}的中**、払戻累積 **{{ dx_returned }}円**（1レース100円換算）。
 
 {% assign dx_sorted = site.data.dx_ledger | sort: "date" | reverse %}
-{% for r in dx_sorted %}
+{% for r in dx_sorted limit: 3 %}
 - **{{ r.date | date: "%Y年%-m月%-d日" }} {{ r.race }}**：予想 {{ r.prediction }} ／ 結果 {{ r.result }}（払戻 {{ r.payout }}円）― {% if r.hit %}**的中**（+{{ r.returned }}円）{% else %}外れ{% endif %}
 {% endfor %}
 
@@ -59,6 +59,10 @@ DX馬券王に入力して予想着順が出たレースだけ、上位3頭を3�
 通算 **{{ kz_races }}戦{{ kz_hits }}的中**、払戻累積 **{{ kz_returned }}円**（1レース100円換算）。
 
 {% assign kz_sorted = site.data.kizoku_ledger | sort: "date" | reverse %}
-{% for r in kz_sorted %}
+{% for r in kz_sorted limit: 3 %}
 - **{{ r.date | date: "%Y年%-m月%-d日" }} {{ r.race }}**：予想 {{ r.prediction }}{% if r.pending %} ― 結果待ち{% else %} ／ 結果 {{ r.result }}（払戻 {{ r.payout }}円）― {% if r.hit %}**的中**（+{{ r.returned }}円）{% else %}外れ{% endif %}{% endif %}
 {% endfor %}
+
+{% if races > 3 or dx_races > 3 or site.data.kizoku_ledger.size > 3 %}
+[過去の記録をすべて見る →]({{ '/records/all/' | relative_url }})
+{% endif %}
