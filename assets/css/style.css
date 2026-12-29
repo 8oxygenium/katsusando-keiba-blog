@@ -317,3 +317,26 @@ details.dx-data table { font-size: 13px; white-space: nowrap; }
 .stat-num { display: block; font-size: 28px; font-weight: 900; color: var(--red); line-height: 1.15; }
 .stat-label { font-size: 12px; letter-spacing: .2em; }
 @media (max-width: 560px) { .stats-grid { grid-template-columns: repeat(2, 1fr); } }
+
+/* ハンバーガーメニュー */
+.menu-button {
+  background: none; border: none; cursor: pointer; padding: 4px 2px;
+  display: inline-flex; flex-direction: column; gap: 5px;
+}
+.menu-button span {
+  display: block; width: 24px; height: 3px; background: var(--ink);
+  transition: transform .2s, opacity .2s;
+}
+.menu-button.open span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+.menu-button.open span:nth-child(2) { opacity: 0; }
+.menu-button.open span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+.menu-drawer {
+  border-bottom: 4px double var(--rule);
+  padding: 10px 0 14px;
+  text-align: center;
+}
+.menu-drawer a {
+  display: block; padding: 8px 0; font-weight: 700;
+  letter-spacing: .25em; font-size: 16px;
+}
+.menu-drawer a:hover { color: var(--red); }
