@@ -1,0 +1,17 @@
+# 3連単1点 通算成績台帳（結果確定順・同じレースは1件だけ）
+- date: 2026-12-27
+  race: 第71回 有馬記念（中山11R）
+  prediction: "1→11→2"
+  result: "1→15→2"
+  hit: false
+  payout: 5150
+  returned: 0
+  url: /posts/2026/12/27/arima-kinen-kekka/
+- date: 2026-12-29
+  race: 第72回 東京大賞典（大井9R）
+  prediction: "8→5→11"
+  result: "6→7→14"
+  hit: false
+  payout: 459710
+  returned: 0
+  url: /posts/2026/12/29/tokyo-daishoten-kekka/
