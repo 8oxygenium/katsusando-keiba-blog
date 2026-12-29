@@ -63,6 +63,5 @@ DX馬券王に入力して予想着順が出たレースだけ、上位3頭を3�
 - **{{ r.date | date: "%Y年%-m月%-d日" }} {{ r.race }}**：予想 {{ r.prediction }}{% if r.pending %} ― 結果待ち{% else %} ／ 結果 {{ r.result }}（払戻 {{ r.payout }}円）― {% if r.hit %}**的中**（+{{ r.returned }}円）{% else %}外れ{% endif %}{% endif %}
 {% endfor %}
 
-{% if races > 3 or dx_races > 3 or site.data.kizoku_ledger.size > 3 %}
 [過去の記録をすべて見る →]({{ '/records/all/' | relative_url }})
-{% endif %}
+
