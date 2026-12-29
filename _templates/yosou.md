@@ -4,6 +4,7 @@ date: YYYY-MM-DD
 race: <レース名>
 image: turf # 芝=turf / ダート=dirt / ナイター=night
 categories: [予想]
+status: pending # 結果が出たら done に変える（doneになるまでバックナンバーに入らない）
 ---
 
 # <レース名> 予想
