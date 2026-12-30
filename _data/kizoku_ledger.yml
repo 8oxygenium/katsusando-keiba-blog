@@ -2,8 +2,7 @@
 - date: 2026-12-30
   race: 東京シンデレラマイル（大井10R）
   prediction: "2→8→10"
-  result: ""
+  result: "6→8→2"
   hit: false
-  payout: 0
+  payout: 10800
   returned: 0
-  pending: true
