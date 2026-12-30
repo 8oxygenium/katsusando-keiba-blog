@@ -4,7 +4,7 @@ date: 2026-12-30
 race: 除夜の鐘特別C1-2（笠松9R）
 categories: [予想]
 image: dirt
-status: pending
+status: done
 ---
 
 # 除夜の鐘特別（笠松9R）予想
