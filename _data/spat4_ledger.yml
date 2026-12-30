@@ -1,3 +1,8 @@
 # SPAT4LOTO（トリプル馬単）週1検証：ソフトごとの馬単1点×3レース
 # 例: - date: 2027-01-01 / track: 大井 / carryover: 10000000 / picks: {カツサンド: "1→2 / 3→4 / 5→6"} / survived: {カツサンド: 1} / hit: false
-[]
+- date: 2026-12-30
+  track: 大井
+  carryover: 32600561
+  picks: {カツサンド: "5→12 / 8→2 / 2→9"}
+  survived: {カツサンド: 0}
+  hit: false
