@@ -39,3 +39,11 @@
   payout: 10800
   returned: 0
   url: /posts/2026/12/30/tokyo-cinderella-mile-kekka/
+- date: 2026-12-30
+  race: 第55回ばんえいダービー（帯広11R）
+  prediction: "5→2→6"
+  result: "9→6→3"
+  hit: false
+  payout: 37620
+  returned: 0
+  url: /posts/2026/12/30/banei-derby-kekka/
