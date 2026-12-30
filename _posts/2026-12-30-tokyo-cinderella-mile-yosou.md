@@ -4,7 +4,7 @@ date: 2026-12-30
 race: 第20回東京シンデレラマイル（大井10R・SIII）
 categories: [予想]
 image: dirt
-status: pending
+status: done
 ---
 
 # 東京シンデレラマイル 予想
