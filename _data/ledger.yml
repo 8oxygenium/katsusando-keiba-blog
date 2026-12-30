@@ -23,3 +23,11 @@
   payout: 3060
   returned: 0
   url: /posts/2026/12/30/kasamatsu-9r-kekka/
+- date: 2026-12-30
+  race: 第30回ライデンリーダー記念（笠松11R）
+  prediction: "8→4→1"
+  result: "11→4→9"
+  hit: false
+  payout: 5840
+  returned: 0
+  url: /posts/2026/12/30/raiden-leader-kinen-kekka/
