@@ -4,7 +4,7 @@ date: 2026-12-30
 race: 第55回ばんえいダービー（帯広11R・BG1）
 categories: [予想]
 image: night
-status: pending
+status: done
 ---
 
 # ばんえいダービー 予想
