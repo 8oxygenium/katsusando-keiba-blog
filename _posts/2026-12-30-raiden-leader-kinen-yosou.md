@@ -4,7 +4,7 @@ date: 2026-12-30
 race: 第30回ライデンリーダー記念（笠松11R・SP I）
 categories: [予想]
 image: dirt
-status: pending
+status: done
 ---
 
 # ライデンリーダー記念 予想
