@@ -1,0 +1,44 @@
+<aside class="np-ad-slot np-ad-slot--text" aria-label="広告">
+  <div class="np-ad-label">PR / 編集部の愛読書・お供</div>
+  <div class="amz-rotator" id="amz-rotator">
+    <a class="amz-card is-active" href="https://www.amazon.co.jp/s?k=%E7%AB%B6%E9%A6%AC+%E8%A1%80%E7%B5%B1+%E6%9C%AC&tag=kanen0naruki-22" target="_blank" rel="nofollow sponsored noopener">
+      <span class="amz-card-kicker">血統派の本棚</span>
+      <span class="amz-card-title">競馬・血統の本を探す →</span>
+      <span class="amz-card-note">3連単1点勝負の合間に、血とコース適性を少し掘りたい人向け。</span>
+    </a>
+    <a class="amz-card" href="https://www.amazon.co.jp/s?k=%E7%AB%B6%E9%A6%AC+%E3%83%87%E3%83%BC%E3%82%BF+%E5%B1%95%E9%96%8B+%E6%9C%AC&tag=kanen0naruki-22" target="_blank" rel="nofollow sponsored noopener">
+      <span class="amz-card-kicker">データ・展開派</span>
+      <span class="amz-card-title">競馬データ・展開の本を探す →</span>
+      <span class="amz-card-note">ペースと脚質の読みを磨く一冊を。</span>
+    </a>
+    <a class="amz-card" href="https://www.amazon.co.jp/s?k=%E5%8F%8C%E7%9C%BC%E9%8F%A1+%E7%AB%B6%E9%A6%AC+%E8%A6%B3%E6%88%A6&tag=kanen0naruki-22" target="_blank" rel="nofollow sponsored noopener">
+      <span class="amz-card-kicker">観戦のお供</span>
+      <span class="amz-card-title">競馬観戦用の双眼鏡を探す →</span>
+      <span class="amz-card-note">現地観戦の直線の攻防を、しっかり追うために。</span>
+    </a>
+    <a class="amz-card" href="https://www.amazon.co.jp/s?k=%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%9C%E3%83%BC%E3%82%A4+%E7%AB%B6%E9%A6%AC+%E3%82%BD%E3%83%95%E3%83%88&tag=kanen0naruki-22" target="_blank" rel="nofollow sponsored noopener">
+      <span class="amz-card-kicker">レトロ予想ソフト</span>
+      <span class="amz-card-title">ゲームボーイ競馬ソフトを探す →</span>
+      <span class="amz-card-note">DX馬券王の仲間たちも、たまに出てきます。</span>
+    </a>
+  </div>
+  <div class="amz-dots" aria-hidden="true"><span class="is-active"></span><span></span><span></span><span></span></div>
+</aside>
+<script>
+(function(){
+  var root=document.getElementById('amz-rotator'); if(!root) return;
+  var cards=root.querySelectorAll('.amz-card');
+  var dots=root.parentNode.querySelectorAll('.amz-dots span');
+  var i=0, timer=null;
+  function show(n){ i=(n+cards.length)%cards.length;
+    cards.forEach(function(c,k){c.classList.toggle('is-active',k===i);});
+    dots.forEach(function(d,k){d.classList.toggle('is-active',k===i);});
+  }
+  function start(){ stop(); timer=setInterval(function(){show(i+1);},4000); }
+  function stop(){ if(timer) clearInterval(timer); }
+  root.addEventListener('mouseenter',stop);
+  root.addEventListener('mouseleave',start);
+  root.addEventListener('touchstart',stop,{passive:true});
+  start();
+})();
+</script>

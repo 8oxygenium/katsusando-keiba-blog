@@ -332,3 +332,12 @@ details.dx-data table { font-size: 13px; white-space: nowrap; }
 .np-ad-slot--text{max-width:680px;padding:14px 18px;border:1px solid #d0cdc5;border-left:3px solid #44403c;text-align:left}
 .np-ad-text-lead{margin:0 0 8px;font-size:.92rem}
 .np-ad-text-link{font-weight:700}
+.amz-rotator{position:relative;min-height:92px}
+.amz-card{position:absolute;inset:0;display:block;text-decoration:none;color:inherit;opacity:0;pointer-events:none;transition:opacity .6s ease}
+.amz-card.is-active{opacity:1;pointer-events:auto;position:relative}
+.amz-card-kicker{display:block;font-size:11px;letter-spacing:.14em;color:#8a2f2b;font-weight:700;margin-bottom:4px}
+.amz-card-title{display:block;font-size:1.08rem;font-weight:700;margin-bottom:4px}
+.amz-card-note{display:block;font-size:.9rem;color:#55504a}
+.amz-dots{text-align:center;margin-top:8px}
+.amz-dots span{display:inline-block;width:7px;height:7px;border-radius:50%;background:#d0cdc5;margin:0 3px}
+.amz-dots span.is-active{background:#8a2f2b}
