@@ -341,3 +341,5 @@ details.dx-data table { font-size: 13px; white-space: nowrap; }
 .amz-dots{text-align:center;margin-top:8px}
 .amz-dots span{display:inline-block;width:7px;height:7px;border-radius:50%;background:#d0cdc5;margin:0 3px}
 .amz-dots span.is-active{background:#8a2f2b}
+.admax-sp{display:none}
+@media (max-width:700px){.admax-pc{display:none}.admax-sp{display:block}}
