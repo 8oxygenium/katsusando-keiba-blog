@@ -4,7 +4,7 @@ date: 2026-12-31
 race: 笠松8R 美酒と喰MARCO開店30年杯A4特別（少頭数）
 categories: [予想]
 image: dirt
-status: pending
+status: done
 ---
 
 # 笠松8R A4特別 予想
