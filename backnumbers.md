@@ -4,10 +4,8 @@ title: バックナンバー集
 permalink: /backnumbers/
 ---
 
-結果が出た記事の一覧です。予想記事は、結果が出てからこちらへ移動します。
+これまでの記事をすべて、日付順に並べています。
 
 {% for post in site.posts %}
-{% if post.status != "pending" %}
-- {{ post.date | date: "%Y年%-m月%-d日" }}　[{{ post.categories.first }}] [{{ post.title }}]({{ post.url | relative_url }})
-{% endif %}
+- {{ post.date | date: "%Y年%-m月%-d日" }}［{{ post.categories.first }}］[{{ post.title }}]({{ post.url | relative_url }})
 {% endfor %}

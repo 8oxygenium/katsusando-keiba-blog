@@ -4,8 +4,7 @@ layout: default
 <section class="lead-note">{{ content }}</section>
 {% include hero.html %}
 
-{% assign pending = site.posts | where: "status", "pending" %}
-{% assign latest = pending.first | default: site.posts.first %}
+{% assign latest = site.posts.first %}
 {% if latest %}
 <article class="lead-story">
   <p class="kicker">
@@ -18,29 +17,10 @@ layout: default
 </article>
 {% endif %}
 
-{% if pending.size > 1 %}
-<section class="back-numbers">
-  <h2 class="section-head">今日の予想</h2>
-  <div class="story-grid">
-    {% for post in pending offset: 1 %}
-    <article class="story">
-      <p class="kicker">
-        <span class="tag tag-{{ post.categories.first }}">{{ post.categories.first }}</span>
-        {{ post.date | date: "%Y年%-m月%-d日" }}
-      </p>
-      <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-      <p>{{ post.excerpt | strip_html | truncate: 110 }}</p>
-    </article>
-    {% endfor %}
-  </div>
-</section>
-{% endif %}
-
 <section class="back-numbers">
   <h2 class="section-head">バックナンバー</h2>
   <div class="story-grid">
-    {% for post in site.posts %}
-    {% if post.status != "pending" and post.url != latest.url %}
+    {% for post in site.posts offset: 1 limit: 6 %}
     <article class="story">
       <p class="kicker">
         <span class="tag tag-{{ post.categories.first }}">{{ post.categories.first }}</span>
@@ -49,9 +29,9 @@ layout: default
       <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
       <p>{{ post.excerpt | strip_html | truncate: 110 }}</p>
     </article>
-    {% endif %}
     {% endfor %}
   </div>
+  <p class="back-numbers-more"><a href="{{ '/backnumbers/' | relative_url }}">etc... バックナンバーをすべて見る →</a></p>
 </section>
 {% include stats.html %}
 {% include support.html %}
