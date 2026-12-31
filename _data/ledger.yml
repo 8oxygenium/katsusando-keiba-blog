@@ -87,3 +87,11 @@
   payout: 16480
   returned: 0
   url: /posts/2026/12/31/tokyo-2sai-yushun-himba-kekka/
+- date: 2026-12-31
+  race: 第57回高知県知事賞（高知8R）
+  prediction: "9→6→12"
+  result: "6→4→12"
+  hit: false
+  payout: 4940
+  returned: 0
+  url: /posts/2026/12/31/kochi-kenchiji-sho-kekka/

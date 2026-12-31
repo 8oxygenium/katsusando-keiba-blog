@@ -9,4 +9,7 @@
 - date: 2026-12-31
   race: 高知県知事賞（高知8R）
   prediction: "6→9→11"
-  pending: true
+  result: "6→4→12"
+  hit: false
+  payout: 4940
+  returned: 0

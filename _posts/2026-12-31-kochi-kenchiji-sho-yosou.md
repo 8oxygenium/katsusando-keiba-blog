@@ -4,7 +4,7 @@ date: 2026-12-31
 race: 第57回高知県知事賞（高知8R）
 categories: [予想]
 image: night
-status: pending
+status: done
 ---
 
 # 高知県知事賞 予想
