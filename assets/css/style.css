@@ -343,3 +343,7 @@ details.dx-data table { font-size: 13px; white-space: nowrap; }
 .amz-dots span.is-active{background:#8a2f2b}
 .admax-sp{display:none}
 @media (max-width:700px){.admax-pc{display:none}.admax-sp{display:block}}
+.amz-card{display:flex;gap:16px;align-items:center}
+.amz-card-img{width:92px;height:138px;object-fit:cover;border:1px solid #d8d2c4;flex:0 0 auto}
+.amz-card-text{display:block}
+@media (max-width:700px){.amz-card-img{width:72px;height:108px}}
