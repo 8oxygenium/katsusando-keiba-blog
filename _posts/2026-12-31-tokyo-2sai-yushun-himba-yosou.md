@@ -4,7 +4,7 @@ date: 2026-12-31
 race: 第50回東京2歳優駿牝馬（大井10R・SⅠ）
 categories: [予想]
 image: dirt
-status: pending
+status: done
 ---
 
 # 東京2歳優駿牝馬 予想
