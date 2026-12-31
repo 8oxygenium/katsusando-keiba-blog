@@ -4,34 +4,69 @@ layout: default
 <section class="lead-note">{{ content }}</section>
 {% include hero.html %}
 
-{% assign latest = site.posts.first %}
-{% if latest %}
-<article class="lead-story">
-  <p class="kicker">
-    <span class="tag tag-{{ latest.categories.first }}">{{ latest.categories.first }}</span>
-    {{ latest.date | date: "%Y年%-m月%-d日" }}
-  </p>
-  <h1><a href="{{ latest.url | relative_url }}">{{ latest.title }}</a></h1>
-  <p class="lead-excerpt">{{ latest.excerpt | strip_html | truncate: 160 }}</p>
-  <p><a class="read-more" href="{{ latest.url | relative_url }}">記事を読む →</a></p>
-</article>
-{% endif %}
+{% assign today = site.time | date: "%Y-%m-%d" %}
 
 <section class="back-numbers">
-  <h2 class="section-head">バックナンバー</h2>
+  <h2 class="section-head">本日のレースの予想</h2>
   <div class="story-grid">
-    {% for post in site.posts offset: 1 limit: 6 %}
+    {% assign shown = 0 %}
+    {% for post in site.posts %}
+      {% assign post_day = post.date | date: "%Y-%m-%d" %}
+      {% if post_day == today and post.categories.first == "予想" %}
+        {% assign shown = shown | plus: 1 %}
     <article class="story">
       <p class="kicker">
         <span class="tag tag-{{ post.categories.first }}">{{ post.categories.first }}</span>
         {{ post.date | date: "%Y年%-m月%-d日" }}
       </p>
       <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-      <p>{{ post.excerpt | strip_html | truncate: 110 }}</p>
     </article>
+      {% endif %}
     {% endfor %}
   </div>
-  <p class="back-numbers-more"><a href="{{ '/backnumbers/' | relative_url }}">etc... バックナンバーをすべて見る →</a></p>
+  {% if shown == 0 %}<p>本日の予想はまだ投稿されていません。</p>{% endif %}
+</section>
+
+<section class="back-numbers">
+  <h2 class="section-head">本日のレースの結果</h2>
+  <div class="story-grid">
+    {% assign shown = 0 %}
+    {% for post in site.posts %}
+      {% assign post_day = post.date | date: "%Y-%m-%d" %}
+      {% if post_day == today and post.categories.first == "結果" %}
+        {% assign shown = shown | plus: 1 %}
+    <article class="story">
+      <p class="kicker">
+        <span class="tag tag-{{ post.categories.first }}">{{ post.categories.first }}</span>
+        {{ post.date | date: "%Y年%-m月%-d日" }}
+      </p>
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+    </article>
+      {% endif %}
+    {% endfor %}
+  </div>
+  {% if shown == 0 %}<p>本日の結果は、レース終了後に投稿されます。</p>{% endif %}
+</section>
+
+<section class="back-numbers">
+  <h2 class="section-head">バックナンバー</h2>
+  <div class="story-grid story-grid-compact">
+    {% assign shown = 0 %}
+    {% for post in site.posts %}
+      {% assign post_day = post.date | date: "%Y-%m-%d" %}
+      {% if post_day != today and shown < 8 %}
+        {% assign shown = shown | plus: 1 %}
+    <article class="story">
+      <p class="kicker">
+        <span class="tag tag-{{ post.categories.first }}">{{ post.categories.first }}</span>
+        {{ post.date | date: "%-m月%-d日" }}
+      </p>
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+    </article>
+      {% endif %}
+    {% endfor %}
+  </div>
+  <p class="back-numbers-more"><a href="{{ '/backnumbers/' | relative_url }}">バックナンバーをすべて見る →</a></p>
 </section>
 {% include stats.html %}
 {% include support.html %}
