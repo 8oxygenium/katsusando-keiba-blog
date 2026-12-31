@@ -4,7 +4,7 @@ date: 2026-12-31
 race: 第50回桐花賞（水沢12R・M1）
 categories: [予想]
 image: night
-status: pending
+status: done
 ---
 
 # 桐花賞 予想
