@@ -4,7 +4,7 @@ date: 2026-12-31
 race: 第55回東海ゴールドカップ（笠松11R・SPⅠ）
 categories: [予想]
 image: dirt
-status: pending
+status: done
 ---
 
 # 東海ゴールドカップ 予想

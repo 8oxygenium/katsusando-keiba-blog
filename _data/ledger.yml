@@ -55,3 +55,11 @@
   payout: 42110
   returned: 0
   url: /posts/2026/12/31/kasamatsu-8r-marco-kekka/
+- date: 2026-12-31
+  race: 第55回東海ゴールドカップ（笠松11R）
+  prediction: "4→10→8"
+  result: "4→6→8"
+  hit: false
+  payout: 2510
+  returned: 0
+  url: /posts/2026/12/31/tokai-gold-cup-kekka/
