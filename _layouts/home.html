@@ -54,7 +54,7 @@ layout: default
     {% assign shown = 0 %}
     {% for post in site.posts %}
       {% assign post_day = post.date | date: "%Y-%m-%d" %}
-      {% if post_day != today and shown < 8 %}
+      {% if post_day != today and shown < 9 %}
         {% assign shown = shown | plus: 1 %}
     <article class="story">
       <p class="kicker">
