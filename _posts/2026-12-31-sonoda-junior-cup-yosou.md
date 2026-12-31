@@ -4,7 +4,7 @@ date: 2026-12-31
 race: 第55回園田ジュニアカップ（園田11R・重賞Ⅰ）
 categories: [予想]
 image: dirt
-status: pending
+status: done
 ---
 
 # 園田ジュニアカップ 予想
