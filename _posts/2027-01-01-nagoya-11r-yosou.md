@@ -4,7 +4,7 @@ date: 2027-01-01
 race: 元日疾風特別A5（名古屋11R）
 categories: [予想]
 image: dirt
-status: pending
+status: done
 ---
 
 # 元日疾風特別A5（名古屋11R）予想【三者対決レース】
