@@ -349,3 +349,10 @@ details.dx-data table { font-size: 13px; white-space: nowrap; }
 @media (max-width:700px){.amz-card-img{width:72px;height:108px}}
 .admax-row{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin:28px auto;max-width:1020px;padding:0 12px}
 .admax-row .np-ad-slot{margin:0}
+
+.admax-side{display:none}
+@media (min-width:1420px){
+  .admax-side{display:block;position:fixed;top:120px;width:160px;z-index:5}
+  .admax-side-left{left:calc(50% - 490px - 184px)}
+  .admax-side-right{right:calc(50% - 490px - 184px)}
+}
