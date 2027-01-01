@@ -347,7 +347,9 @@ details.dx-data table { font-size: 13px; white-space: nowrap; }
 .amz-card-img{width:92px;height:138px;object-fit:cover;border:1px solid #d8d2c4;flex:0 0 auto}
 .amz-card-text{display:block}
 @media (max-width:700px){.amz-card-img{width:72px;height:108px}}
-.admax-row{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin:28px auto;max-width:1020px;padding:0 12px}
+.admax-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:28px auto;max-width:1020px;padding:0 12px;box-sizing:border-box}
+.admax-row .np-ad-slot--box{flex:0 0 300px;width:300px;box-sizing:border-box}
+@media (min-width:1000px){.admax-row{flex-wrap:nowrap}}
 .admax-row .np-ad-slot{margin:0}
 
 .admax-side{display:none}
