@@ -6,9 +6,11 @@ permalink: /contact/
 
 当ブログへのご意見・ご感想、記事内容の誤りのご指摘などは、こちらからお願いします。
 
-お問い合わせフォームは現在準備中です。準備が整い次第、このページに設置します。
+- [お問い合わせフォームはこちら](https://docs.google.com/forms/d/e/1FAIpQLSejwwhLnBv_Vk0rk_8v7tnwFRdA7DLzVQUOUUdkKRLxKUT69Q/viewform)
 
-それまでの間、応援メッセージは投げ銭サービス「OFUSE」のページから送ることができます。
+ご入力いただいた個人情報は、お問い合わせへの回答のためにのみ利用します。
+
+応援メッセージは投げ銭サービス「OFUSE」のページからも送ることができます。
 
 - [OFUSEで応援する](https://ofuse.me/16090300)
 
