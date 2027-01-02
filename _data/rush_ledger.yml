@@ -8,13 +8,14 @@
 - date: 2027-01-02
   race: "名古屋1R 初夢賞C23"
   prediction: "馬連 5-8、5-6、1-5、5-9、5-10（5点・朝版）"
-  result: "馬連 1-5（1着1セレナブリーズ、2着5エイシンビクーニャ、3着4エンデューロ）"
-  hit: true
-  payout: 700
-  returned: 700
+  result: "結果待ち"
+  hit: false
+  payout: 0
+  returned: 0
+  pending: true
 - date: 2027-01-02
   race: "園田11R 新春賞"
-  prediction: "馬連 2-6、1-2、2-4、2-8（4点・朝版）"
+  prediction: "馬連 1-2、2-6、2-5（3点・最終版）"
   result: "結果待ち"
   hit: false
   payout: 0
