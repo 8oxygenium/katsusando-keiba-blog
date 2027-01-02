@@ -5,3 +5,35 @@
   hit: false
   payout: 3580
   returned: 0
+- date: 2027-01-02
+  race: "名古屋1R 初夢賞C23"
+  prediction: "入力待ち（朝版オッズ10:18、買う馬5・買わない馬3）"
+  result: "結果待ち"
+  hit: false
+  payout: 0
+  returned: 0
+  pending: true
+- date: 2027-01-02
+  race: "園田11R 新春賞"
+  prediction: "入力待ち（朝版オッズ10:18、買う馬2・買わない馬5）"
+  result: "結果待ち"
+  hit: false
+  payout: 0
+  returned: 0
+  pending: true
+- date: 2027-01-02
+  race: "川崎11R 川崎マイラーズ"
+  prediction: "入力待ち（朝版オッズ10:18、買う馬2・買わない馬10）"
+  result: "結果待ち"
+  hit: false
+  payout: 0
+  returned: 0
+  pending: true
+- date: 2027-01-02
+  race: "帯広8R 帯広記念"
+  prediction: "入力待ち（朝版オッズ10:19、買う馬5・買わない馬7）"
+  result: "結果待ち"
+  hit: false
+  payout: 0
+  returned: 0
+  pending: true
