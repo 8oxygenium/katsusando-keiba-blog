@@ -4,7 +4,7 @@ date: 2027-01-02
 race: 第49回帯広記念BG1（帯広8R）
 categories: [予想]
 image: night
-status: pending
+status: done
 ---
 
 # 第49回帯広記念BG1（帯広8R）予想
