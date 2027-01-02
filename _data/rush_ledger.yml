@@ -13,3 +13,11 @@
   payout: 0
   returned: 0
   pending: true
+- date: 2027-01-02
+  race: "園田11R 新春賞"
+  prediction: "馬連 2-6、1-2、2-4、2-8（4点・朝版）"
+  result: "結果待ち"
+  hit: false
+  payout: 0
+  returned: 0
+  pending: true
