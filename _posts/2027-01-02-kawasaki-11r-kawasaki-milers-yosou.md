@@ -4,7 +4,7 @@ date: 2027-01-02
 race: 第19回川崎マイラーズSIII（川崎11R）
 categories: [予想]
 image: dirt
-status: pending
+status: done
 ---
 
 # 第19回川崎マイラーズSIII（川崎11R）予想
