@@ -103,3 +103,11 @@
   payout: 23560
   returned: 0
   url: /posts/2027/01/01/nagoya-11r-kekka/
+- date: 2027-01-02
+  race: 初夢賞C23（名古屋1R）
+  prediction: "5→6→1"
+  result: "1→5→4"
+  hit: false
+  payout: 67330
+  returned: 0
+  url: /posts/2027/01/02/nagoya-1r-kekka/
