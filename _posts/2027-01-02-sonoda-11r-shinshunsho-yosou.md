@@ -4,7 +4,7 @@ date: 2027-01-02
 race: 第69回新春賞（園田11R）
 categories: [予想]
 image: dirt
-status: pending
+status: done
 ---
 
 # 第69回新春賞（園田11R）予想
