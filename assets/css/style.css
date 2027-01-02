@@ -358,3 +358,6 @@ details.dx-data table { font-size: 13px; white-space: nowrap; }
   .admax-side-left{left:calc(50% - 490px - 184px)}
   .admax-side-right{right:calc(50% - 490px - 184px)}
 }
+
+.pair-link{text-align:center;margin:24px 0 8px}.pair-link a{display:inline-block;border:1px solid #8a2b23;color:#8a2b23;padding:8px 18px;text-decoration:none;font-weight:bold;background:#f7f2e4}
+.stats-all{text-align:center;margin:12px 0 0;font-size:.95em}

@@ -11,6 +11,10 @@ layout: default
   <div class="post-content">
     {{ content }}
   </div>
+  {% assign pair_slug = nil %}
+  {% if page.slug contains '-yosou' %}{% assign pair_slug = page.slug | replace: '-yosou', '-kekka' %}{% assign pair_label = 'このレースの結果を見る →' %}
+  {% elsif page.slug contains '-kekka' %}{% assign pair_slug = page.slug | replace: '-kekka', '-yosou' %}{% assign pair_label = '← このレースの予想を見る' %}{% endif %}
+  {% if pair_slug %}{% for post in site.posts %}{% if post.slug == pair_slug %}<p class="pair-link"><a href="{{ post.url | relative_url }}">{{ pair_label }}</a></p>{% endif %}{% endfor %}{% endif %}
   {% include support.html %}
   <p class="article-foot"><a href="{{ '/' | relative_url }}">← 一面へ戻る</a></p>
 </article>

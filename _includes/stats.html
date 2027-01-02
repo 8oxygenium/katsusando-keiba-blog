@@ -9,4 +9,8 @@
     <div class="stat"><span class="stat-num">{% if site.data.stats.races > 0 %}{{ site.data.stats.payout | times: 1.0 | divided_by: site.data.stats.races | round: 1 }}%{% else %}—{% endif %}</span><span class="stat-label">回収率</span></div>
     <div class="stat"><span class="stat-num">{% if site.data.stats.races > 0 %}{{ site.data.stats.nearpins | default: 0 | times: 100.0 | divided_by: site.data.stats.races | round: 1 }}%{% else %}—{% endif %}</span><span class="stat-label">ニアピン率</span></div>
   </div>
+  {% assign all_races = site.data.ledger | size %}
+  {% assign all_hits = 0 %}{% assign all_returned = 0 %}
+  {% for e in site.data.ledger %}{% if e.hit %}{% assign all_hits = all_hits | plus: 1 %}{% endif %}{% assign all_returned = all_returned | plus: e.returned %}{% endfor %}
+  <p class="stats-all">通算（{{ site.data.ledger.first.date | date: "%Y年%-m月%-d日" }}〜）：{{ all_races }}戦 {{ all_hits }}的中{% if all_races > 0 %}・回収率 {{ all_returned | times: 1.0 | divided_by: all_races | round: 1 }}%{% endif %}（<a href="{{ '/records/' | relative_url }}">通算成績ページ</a>）</p>
 </section>
