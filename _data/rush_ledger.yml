@@ -21,3 +21,11 @@
   payout: 0
   returned: 0
   pending: true
+- date: 2027-01-02
+  race: "川崎11R 川崎マイラーズ"
+  prediction: "馬連 3-6、2-3、3-4、3-5、2-6、2-4、2-5（7点・朝版）"
+  result: "結果待ち"
+  hit: false
+  payout: 0
+  returned: 0
+  pending: true
